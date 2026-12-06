@@ -1,10 +1,10 @@
 :root {
-  --green: #2f4a32;
+  --green: #33503b;
   --green-dark: #1f3322;
   --sage: #8aa27a;
   --sand: #f4efe3;
-  --sand-2: #e9dfc7;
-  --clay: #b8794a;
+  --sand-2: #e8dcc4;
+  --clay: #a07a45;
   --ink: #1d2420;
   --muted: #5b655d;
   --line: #ddd4bf;
@@ -54,7 +54,9 @@ p { margin: 0 0 1em; }
 .lead { font-size: clamp(1.1rem, 1.6vw, 1.3rem); color: var(--muted); max-width: 620px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
 .hero-texture { position: absolute; right: -80px; bottom: -60px; width: 520px; height: 520px; opacity: .12;
-  background: url("/leaf.svg") center / contain no-repeat; transform: rotate(-12deg); }
+  background: url("/logo-mark.png") center / contain no-repeat; transform: rotate(-12deg); }
+
+.hero-logo { width: min(420px, 80%); height: auto; margin-bottom: 36px; }
 
 /* Sections */
 .section { padding: clamp(70px, 9vw, 120px) 0; }
