@@ -11,3 +11,11 @@ Change `public/index.html`. The contact email is set in `public/index.html` and 
 ## Deploy
 Connected to Cloudflare via GitHub: every push to the production branch redeploys.
 Manual deploy: `npx wrangler deploy`.
+
+## Saved images
+- `assets/originals/` — full-size logo and house photo taken from the old Squarespace site
+- `assets/web/` — web-sized house photo, ready to move into `public/images/` when it gets placed on a page
+
+## Live deploy (current)
+`python3 scripts/build-worker.py` bundles `public/` into `dist/worker.js`, which is uploaded as the
+`hempbuildingventures` Worker, attached to hempbuildingventures.com and www (www redirects to the bare domain).
