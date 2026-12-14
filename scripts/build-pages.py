@@ -77,6 +77,7 @@ FOOT = """
     <div class="wrap footer-inner">
       <a class="brand" href="/"><img src="/logo-mark.png" alt="" width="26" height="32"><span>Hemp Building <em>Ventures</em></span></a>
       <nav class="footer-nav"><a href="/resources/">Resource Center</a><a href="/resources/hemp-building-faq/">FAQ</a><a href="/#contact">Contact</a></nav>
+      <div class="social"><a href="https://www.instagram.com/hempbuildingventures/" target="_blank" rel="noopener me" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21 7.4c-.1-1.5-.4-2.8-1.5-3.9S17.1 2.1 15.6 2C14 2 10 2 8.4 2 6.9 2.1 5.6 2.4 4.5 3.5S3.1 5.9 3 7.4C3 9 3 14 3 15.6c.1 1.5.4 2.8 1.5 3.9s2.4 1.4 3.9 1.5c1.6.1 6.6.1 8.2 0 1.5-.1 2.8-.4 3.9-1.5s1.4-2.4 1.5-3.9c.1-1.6.1-6.6 0-8.2zm-2 9.8c-.3.8-1 1.5-1.8 1.8-1.3.5-4.3.4-5.2.4s-3.9.1-5.2-.4c-.8-.3-1.5-1-1.8-1.8-.5-1.3-.4-4.3-.4-5.2s-.1-3.9.4-5.2c.3-.8 1-1.5 1.8-1.8C8.1 4.5 11.1 4.6 12 4.6s3.9-.1 5.2.4c.8.3 1.5 1 1.8 1.8.5 1.3.4 4.3.4 5.2s.1 3.9-.4 5.2z"/></svg></a><a href="https://www.facebook.com/HempBuildingVentures/" target="_blank" rel="noopener me" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a><a href="https://www.linkedin.com/in/henry-valles-02bb0325/" target="_blank" rel="noopener" aria-label="Henry on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.9 8.8H3.6V20h3.3V8.8zM5.2 3.5a1.9 1.9 0 1 0 0 3.9 1.9 1.9 0 0 0 0-3.9zM20.4 13.6c0-3-.6-5.1-4.1-5.1-1.7 0-2.8.9-3.2 1.8h-.1V8.8H9.8V20h3.3v-5.5c0-1.5.3-2.9 2.1-2.9s1.8 1.7 1.8 3V20h3.4v-6.4z"/></svg></a></div>
       <p>&copy; <span id="year">2026</span> Hemp Building Ventures. All rights reserved.</p>
     </div>
   </footer>
@@ -287,6 +288,8 @@ def build_home():
     org = dict(ORG, **{"@context": "https://schema.org", "@type": ["Organization", "HomeAndConstructionBusiness"],
         "description": "Hemp Building Ventures designs and builds healthy, energy-efficient, carbon-storing homes and buildings with hempcrete and other hemp-based materials.",
         "image": f"{SITE}/logo.png",
+        "sameAs": ["https://www.facebook.com/HempBuildingVentures/", "https://www.instagram.com/hempbuildingventures/"],
+        "founder": {"@type": "Person", "name": "Henry", "jobTitle": "Founder", "sameAs": ["https://www.linkedin.com/in/henry-valles-02bb0325/"]},
         "knowsAbout": ["Hempcrete", "Hemp-lime construction", "Natural building", "Low-carbon construction", "Lime plaster", "Building retrofits"],
         "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": n}} for n in
             ["Hemp building consulting and feasibility", "Hempcrete design and detailing", "Hempcrete construction and installation",

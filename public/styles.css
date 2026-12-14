@@ -211,3 +211,10 @@ tr:last-child th, tr:last-child td { border-bottom: 0; }
   .resource-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 760px) { .resource-grid { grid-template-columns: 1fr; } .cta-box { padding: 28px; } }
+
+.social { display: flex; gap: 10px; }
+.social a { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; border: 1px solid rgba(232,220,196,.3); color: var(--sand-2); transition: background .2s, color .2s; }
+.social a:hover { background: var(--sand); color: var(--charcoal); }
+.social svg { width: 18px; height: 18px; fill: currentColor; }
+.li-link { display: inline-block; margin-top: 6px; color: var(--sand); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(232,220,196,.4); }
+.li-link:hover { border-color: var(--sand); }
