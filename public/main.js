@@ -21,7 +21,7 @@ const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
 
 // Contact form: open the visitor's email app with a pre-filled message
-const CONTACT_EMAIL = 'info@hempbuildingventures.com';
+const CONTACT_EMAIL = 'henry@hempbuildingventures.com';
 const form = document.getElementById('contact-form');
 if (form) {
   form.addEventListener('submit', (e) => {

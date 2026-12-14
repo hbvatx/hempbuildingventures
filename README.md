@@ -22,3 +22,8 @@ Resource articles and FAQs live in `scripts/content.py`. After editing, run `pyt
 ## Live deploy (current)
 `python3 scripts/build-worker.py` bundles `public/` into `dist/worker.js`, which is uploaded as the
 `hempbuildingventures` Worker, attached to hempbuildingventures.com and www (www redirects to the bare domain).
+
+## Preview before publishing
+Changes go to the `hempbuildingventures-preview` Worker first
+(https://hempbuildingventures-preview.hempbuildingventures.workers.dev). After approval, the same
+`dist/worker.js` is uploaded to the `hempbuildingventures` Worker that serves the real domain.

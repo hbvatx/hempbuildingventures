@@ -45,6 +45,7 @@ def head(title, desc, path, extra_ld=()):
   <meta property="og:image" content="{SITE}/logo.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#33503b">
+  <link rel="preload" href="/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
   {''.join(ld(o) for o in extra_ld)}
 </head>
@@ -64,7 +65,7 @@ def head(title, desc, path, extra_ld=()):
         <a href="/#services">Services</a>
         <a href="/resources/">Resources</a>
         <a href="/#about">About</a>
-        <a class="btn btn-small" href="/#contact">Start a project</a>
+        <a class="btn btn-small" href="/#contact">Get in touch</a>
       </nav>
     </div>
   </header>
