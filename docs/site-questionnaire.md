@@ -18,7 +18,7 @@
 16. Booking: All — online scheduler, contact form, and phone
 17. Scheduler: Calendly — https://calendly.com/henry-hempbuildingventures/30min
 18. Consultations: Free intro call, then paid deeper sessions
-19. Shop page: Product list linking to vendor with discount code
+19. Shop page: Product list linking to vendor with discount code — on hold (vendor details not needed yet, per owner 2026-12-14)
 20. Products: Hempcrete materials, hemp blocks, hemp insulation, plasters & finishes, mineral paints, cork, and other healthy building materials added over time
 21. Featured services: Consulting, design support, construction/install, training & workshops (all equally)
 22. Speaking: List past talks only (no booking form)
