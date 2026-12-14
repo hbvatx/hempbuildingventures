@@ -181,7 +181,7 @@ def build_article(a):
         <div class="cta-box">
           <h2>Thinking about building with hemp?</h2>
           <p>Tell us about your project and we'll help you figure out whether hemp is the right fit.</p>
-          <a class="btn" href="/#contact">Start a conversation</a>
+          <div class="cta-actions"><a class="btn" href="/#contact">Get in touch</a><a class="btn btn-outline-light" href="https://calendly.com/henry-hempbuildingventures/30min" target="_blank" rel="noopener">Book a free intro call</a></div>
         </div>
       </article>
       <section class="related"><h2>Keep reading</h2><div class="resource-grid">{rel_html}</div></section>

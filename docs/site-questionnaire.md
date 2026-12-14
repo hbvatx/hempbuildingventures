@@ -16,7 +16,7 @@
 14. About: Founder story leading into the mission
 15. Owner photo: Yes, prominently (homepage and About)
 16. Booking: All — online scheduler, contact form, and phone
-17. Scheduler: Calendly
+17. Scheduler: Calendly — https://calendly.com/henry-hempbuildingventures/30min
 18. Consultations: Free intro call, then paid deeper sessions
 19. Shop page: Product list linking to vendor with discount code
 20. Products: Hempcrete materials, hemp blocks, hemp insulation, plasters & finishes, mineral paints, cork, and other healthy building materials added over time
